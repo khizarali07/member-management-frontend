@@ -34,7 +34,7 @@ function ActivityCard({
   const fetchnames = async () => {
     const res1 = await axios({
       method: "GET",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getusers",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/getusers",
       // Important: include credentials
     });
     const members1 = res1.data.data.data;
@@ -42,7 +42,7 @@ function ActivityCard({
 
     const res2 = await axios({
       method: "GET",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getmanagers",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/getmanagers",
       // Important: include credentials
     });
 

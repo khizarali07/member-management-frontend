@@ -41,7 +41,7 @@ function Updatemember({
     if (role === "Manager") {
       const res = await axios({
         method: "POST",
-        url: `https://backend-production-e5ac.up.railway.app/api/v1/users/updateuser/${id}`,
+        url: `https://member-management-backend-rose.vercel.app/api/v1/users/updateuser/${id}`,
         data: { formData },
         // Important: include credentials
       });
@@ -52,7 +52,7 @@ function Updatemember({
     } else {
       const res = await axios({
         method: "POST",
-        url: `https://backend-production-e5ac.up.railway.app/api/v1/users/updatemember/${id}`,
+        url: `https://member-management-backend-rose.vercel.app/api/v1/users/updatemember/${id}`,
         data: { formData },
         // Important: include credentials
       });

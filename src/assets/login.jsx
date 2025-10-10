@@ -23,7 +23,7 @@ function Login({ setuser }) {
     evt.preventDefault();
     const res = await axios({
       method: "POST",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/login",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/login",
       data: {
         email,
         password,

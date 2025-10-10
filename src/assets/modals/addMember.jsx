@@ -43,7 +43,7 @@ export default function AddMember({ fetchM, role }) {
           setTimeout(hide, 2000);
           res = await axios({
             method: "POST",
-            url: "https://backend-production-e5ac.up.railway.app/api/v1/users/signup",
+            url: "https://member-management-backend-rose.vercel.app/api/v1/users/signup",
             data: { formData },
             // Important: include credentials
           });
@@ -63,7 +63,7 @@ export default function AddMember({ fetchM, role }) {
           setTimeout(hide, 2000);
           res = await axios({
             method: "POST",
-            url: "https://backend-production-e5ac.up.railway.app/api/v1/users/createmember",
+            url: "https://member-management-backend-rose.vercel.app/api/v1/users/createmember",
             data: { formData },
             // Important: include credentials
           });

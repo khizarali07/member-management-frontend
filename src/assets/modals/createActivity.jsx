@@ -31,7 +31,7 @@ function CreateActivity({ LinkID, firstName, lastName }) {
         } else {
           await axios({
             method: "POST",
-            url: `https://backend-production-e5ac.up.railway.app/api/v1/users/createactivity`,
+            url: `https://member-management-backend-rose.vercel.app/api/v1/users/createactivity`,
             data: { formData },
             // Important: include credentials
           });
@@ -61,7 +61,7 @@ function CreateActivity({ LinkID, firstName, lastName }) {
   const fetchmanagers = async () => {
     const res = await axios({
       method: "GET",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getmanagers",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/getmanagers",
       // Important: include credentials
     });
     const members = res.data.data.data;

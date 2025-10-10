@@ -32,12 +32,12 @@ function Activity({ user }) {
     if (userRole === "Admin") {
       res = await axios({
         method: "GET",
-        url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getallactivity",
+        url: "https://member-management-backend-rose.vercel.app/api/v1/users/getallactivity",
       });
     } else {
       res = await axios({
         method: "POST",
-        url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getactivity",
+        url: "https://member-management-backend-rose.vercel.app/api/v1/users/getactivity",
         data: {
           jwt: cookieValue,
         },

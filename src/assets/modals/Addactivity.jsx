@@ -31,7 +31,7 @@ export default function AddActivity({ fetch }) {
         } else {
           await axios({
             method: "POST",
-            url: `https://backend-production-e5ac.up.railway.app/api/v1/users/createactivity`,
+            url: `https://member-management-backend-rose.vercel.app/api/v1/users/createactivity`,
             data: { formData },
             // Important: include credentials
           });
@@ -59,7 +59,7 @@ export default function AddActivity({ fetch }) {
     try {
       const res = await axios({
         method: "GET",
-        url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getusers",
+        url: "https://member-management-backend-rose.vercel.app/api/v1/users/getusers",
         // Important: include credentials if needed
       });
       const members = res.data.data.data;
@@ -74,7 +74,7 @@ export default function AddActivity({ fetch }) {
     try {
       const res = await axios({
         method: "GET",
-        url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getmanagers",
+        url: "https://member-management-backend-rose.vercel.app/api/v1/users/getmanagers",
         // Important: include credentials if needed
       });
       const members = res.data.data.data;

@@ -4,7 +4,7 @@ function Deleteactivity({ id, fetchActivity }) {
   const handlesubmit = async () => {
     const res = await axios({
       method: "GET",
-      url: `https://backend-production-e5ac.up.railway.app/api/v1/users/deleteactivity/${id}`,
+      url: `https://member-management-backend-rose.vercel.app/api/v1/users/deleteactivity/${id}`,
       // Important: include credentials
     });
 

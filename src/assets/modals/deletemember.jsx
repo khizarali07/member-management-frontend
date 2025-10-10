@@ -5,7 +5,7 @@ function Deletemember({ id, fetchMembers, role }) {
     if (role === "Manager") {
       const res = await axios({
         method: "GET",
-        url: `https://backend-production-e5ac.up.railway.app/api/v1/users/delete/${id}`,
+        url: `https://member-management-backend-rose.vercel.app/api/v1/users/delete/${id}`,
         // Important: include credentials
       });
 
@@ -15,7 +15,7 @@ function Deletemember({ id, fetchMembers, role }) {
     } else {
       const res = await axios({
         method: "GET",
-        url: `https://backend-production-e5ac.up.railway.app/api/v1/users/deletemember/${id}`,
+        url: `https://member-management-backend-rose.vercel.app/api/v1/users/deletemember/${id}`,
         // Important: include credentials
       });
 

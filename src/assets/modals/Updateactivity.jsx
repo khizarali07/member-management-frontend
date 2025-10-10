@@ -34,7 +34,7 @@ function Updateactivity({
   const handleSubmit = async () => {
     const res = await axios({
       method: "POST",
-      url: `https://backend-production-e5ac.up.railway.app/api/v1/users/updateactivity/${id}`,
+      url: `https://member-management-backend-rose.vercel.app/api/v1/users/updateactivity/${id}`,
       data: { formData },
       // Important: include credentials
     });
@@ -50,7 +50,7 @@ function Updateactivity({
   const fetchmembers = async () => {
     const res = await axios({
       method: "GET",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getusers",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/getusers",
       // Important: include credentials
     });
     const members = res.data.data.data;
@@ -62,7 +62,7 @@ function Updateactivity({
   const fetchmanagers = async () => {
     const res = await axios({
       method: "GET",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getmanagers",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/getmanagers",
       // Important: include credentials
     });
     const members = res.data.data.data;

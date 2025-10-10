@@ -28,7 +28,7 @@ function Members({ user }) {
     }
     const res = await axios({
       method: "GET",
-      url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getusers",
+      url: "https://member-management-backend-rose.vercel.app/api/v1/users/getusers",
       // Important: include credentials
     });
     members = res.data.data.data;
@@ -61,7 +61,7 @@ function Members({ user }) {
       if (sortbydate === "default") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/getusers",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/getusers",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -72,7 +72,7 @@ function Members({ user }) {
       if (sortbydate === "assending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/dateasc",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/dateasc",
           // Important: include credentials
         });
         console.log(res);
@@ -84,7 +84,7 @@ function Members({ user }) {
       if (sortbydate === "desending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/datedesc",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/datedesc",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -97,7 +97,7 @@ function Members({ user }) {
       if (sortbydate === "default" || sortbydate === "assending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/active",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/active",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -109,7 +109,7 @@ function Members({ user }) {
       if (sortbydate === "desending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/activedesc",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/activedesc",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -122,7 +122,7 @@ function Members({ user }) {
       if (sortbydate === "default" || sortbydate === "assending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/notactive",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/notactive",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -134,7 +134,7 @@ function Members({ user }) {
       if (sortbydate === "desending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/notactivedesc",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/notactivedesc",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -147,7 +147,7 @@ function Members({ user }) {
       if (sortbydate === "default" || sortbydate === "assending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/lactive",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/lactive",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -159,7 +159,7 @@ function Members({ user }) {
       if (sortbydate === "desending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/lactivedesc",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/lactivedesc",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -172,7 +172,7 @@ function Members({ user }) {
       if (sortbydate === "default" || sortbydate === "assending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/moved",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/moved",
           // Important: include credentials
         });
         members = res.data.data.data;
@@ -184,7 +184,7 @@ function Members({ user }) {
       if (sortbydate === "desending_d") {
         const res = await axios({
           method: "GET",
-          url: "https://backend-production-e5ac.up.railway.app/api/v1/users/moveddesc",
+          url: "https://member-management-backend-rose.vercel.app/api/v1/users/moveddesc",
           // Important: include credentials
         });
         members = res.data.data.data;
